@@ -1,0 +1,4 @@
+rank,pattern,n_elements,n_items,count,support
+1,<(icu=no)(icu=yes)>,2,2,29,0.6041666666666666
+2,<(icu=no)(urg=Emergency)>,2,2,27,0.5625
+2,<(urg=Emergency)(icu=yes)>,2,2,27,0.5625

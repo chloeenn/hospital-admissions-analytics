@@ -1,0 +1,8 @@
+,PC1,PC2,PC3
+anchor_age,0.0852,0.1155,0.9456
+hospital_los_days,0.4207,-0.1799,-0.1632
+icu_los_days_total,0.5176,-0.2077,-0.0677
+n_icu_stays,0.4596,-0.3036,-0.0232
+ed_los_hours,-0.1307,0.5768,-0.2598
+drg_severity,0.361,0.5318,-0.0623
+drg_mortality,0.4351,0.4512,0.0515

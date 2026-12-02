@@ -1,0 +1,3 @@
+classifier,test_accuracy,train_accuracy,cv_mean_accuracy,cv_std,macro_f1,weighted_f1,macro_auc,micro_auc,auc_short,auc_medium,auc_long,baseline_accuracy
+Decision tree,0.6024,0.625,0.5745,0.057,0.6052,0.6037,0.7946,0.7993,0.8168,0.7775,0.7896,0.3494
+Naive Bayes,0.6265,0.6302,0.6,0.0671,0.6359,0.6336,0.7956,0.8099,0.8873,0.7082,0.7734,0.3494

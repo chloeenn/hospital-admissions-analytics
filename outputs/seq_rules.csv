@@ -1,0 +1,3 @@
+rule_id,pattern,antecedent,consequent,count,support,support_antecedent,confidence
+S1,<(urg=Emergency)(icu=yes)>,<(urg=Emergency)>,<(icu=yes)>,27,0.5625,0.7916666666666666,0.7105263157894737
+S2,<(icu=no)(icu=yes)>,<(icu=no)>,<(icu=yes)>,29,0.6041666666666666,0.8541666666666666,0.7073170731707317

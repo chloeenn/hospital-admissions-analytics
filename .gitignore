@@ -1,0 +1,53 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.coverage
+
+# Virtual environments and local settings
+.venv/
+venv/
+.env
+.claude/
+
+# Editor and OS files
+.history/
+.vscode/
+.idea/
+.DS_Store
+._*
+*.swp
+*~
+Thumbs.db
+
+# Excel lock files and archives
+~$*.xlsx
+*.zip
+
+# LaTeX report sources, figures it reads and build artifacts
+*.tex
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+assets/
+
+# Reports and stray copies in the project root
+# (the workbook outputs/mimic_analysis.xlsx stays tracked)
+/*-report/
+/*.pdf
+/*.xlsx
+
+# Temporary files
+scratch/
+tmp/
+*.bak
+*.orig

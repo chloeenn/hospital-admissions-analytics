@@ -1,0 +1,14 @@
+type,attribute,n,statistic,value
+Nominal,admission_type,275,Mode,EW EMER.
+Nominal,admission_type,275,Frequency counts,EW EMER.=104; OBSERVATION ADMIT=45; URGENT=38; EU OBSERVATION=30; SURGICAL SAME DAY ADMISSION=18; DIRECT EMER.=15; ELECTIVE=13; DIRECT OBSERVATION=7; AMBULATORY OBSERVATION=5
+Ordinal,drg_mortality (APR only),221,Median,2 Moderate
+Ordinal,drg_mortality (APR only),221,Mode,2 Moderate
+Interval,admit_hour (0-23),275,Mean,13.53
+Interval,admit_hour (0-23),275,Mode (peak hour),23:00-23:59 (21 admissions)
+Ratio,icustays.los (days),140,Mean,3.679
+Ratio,icustays.los (days),140,Standard deviation,3.896
+Ratio,icustays.los (days),140,"Median (extra, for skew)",2.155
+Interval,admit_hour (0-23),275,Circular mean hour,19.99
+Interval,admit_hour (0-23),275,Mean resultant length R,0.270
+Ratio,icustays.los (days),140,Tukey whisker low (extra),0.024
+Ratio,icustays.los (days),140,Tukey whisker high (extra),10.494

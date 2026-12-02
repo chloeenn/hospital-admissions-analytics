@@ -1,0 +1,3 @@
+gender,n,min,Q1,median,Q3,max,mean,whisker_low,whisker_high,n_outliers_beyond_whiskers
+F,43,21,49.0,63.0,73.0,91,60.81,21,91,0
+M,57,28,52.0,64.0,70.0,91,62.46,28,91,0

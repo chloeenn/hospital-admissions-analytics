@@ -1,0 +1,6 @@
+rank,support,size,items,count
+1,0.32727272727272727,2,"src=ED, urg=Emergency",90
+2,0.29454545454545455,2,"icu=no, ins=Other",81
+3,0.2581818181818182,2,"icu=no, los=short",71
+4,0.2581818181818182,2,"icu=no, src=ED",71
+5,0.2545454545454545,2,"icu=no, urg=Observation",70
